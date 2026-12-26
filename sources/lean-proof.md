@@ -2,7 +2,7 @@
 
 `proof.md` is the written proof. The Lean proof has the same outline, and it proves the same two assertions without any cited hypothesis. Two arguments take another route: the upper bound for three horses (Sections 3 and 4 of `proof.md`) and the proofs by contradiction along subsequences (Sections 3 and 6). This file describes these routes. A table then goes through `proof.md` from start to end.
 
-Theorem names are in the namespace `ThreeHorseRaceNoUndefeateSplit`, and those that begin with `Sanity.` are in the namespace `ThreeHorseRaceNoUndefeateSplit.Sanity`. The files are in the folder `ThreeHorseRaceNoUndefeateSplit`.
+Theorem names are in the namespace `HorizonLawUndefeatedHorseRaceBets`, and those that begin with `Sanity.` are in the namespace `HorizonLawUndefeatedHorseRaceBets.Sanity`. The files are in the folder `HorizonLawUndefeatedHorseRaceBets`.
 
 ## Conventions
 

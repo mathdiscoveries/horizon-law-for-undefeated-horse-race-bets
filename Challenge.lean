@@ -22,7 +22,7 @@ statements, whose proofs are placeholders here.
 
 @[expose] public noncomputable section
 
-namespace ThreeHorseRaceNoUndefeateSplit
+namespace HorizonLawUndefeatedHorseRaceBets
 
 open Filter Topology
 
@@ -144,4 +144,4 @@ theorem uniform_last_horizon :
             (2 * Real.pi * q * (1 - q)) ^ (-(1 / 3) : ℝ)))) := by
   sorry
 
-end ThreeHorseRaceNoUndefeateSplit
+end HorizonLawUndefeatedHorseRaceBets

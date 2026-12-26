@@ -111,7 +111,7 @@
    "configFile": "lakefile.toml"
   }
  ],
- "name": "ThreeHorseRaceNoUndefeateSplit",
+ "name": "HorizonLawUndefeatedHorseRaceBets",
  "lakeDir": ".lake",
  "fixedToolchain": false
 }

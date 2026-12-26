@@ -1,4 +1,4 @@
-# Formalization Status (`ThreeHorseRaceNoUndefeateSplit`)
+# Formalization Status (`HorizonLawUndefeatedHorseRaceBets`)
 
 **Remaining barriers: 0. Neither compared theorem has an external hypothesis.**
 

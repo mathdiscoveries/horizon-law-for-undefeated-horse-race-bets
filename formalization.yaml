@@ -192,19 +192,19 @@ sources:
 lean:
   version: "leanprover/lean4:v4.35.0"
   mathlib_version: "v4.35.0"
-  target: "ThreeHorseRaceNoUndefeateSplit"
+  target: "HorizonLawUndefeatedHorseRaceBets"
   challenge_file: "Challenge.lean"
   solution_file: "Solution.lean"
   comparator_config: "comparator.json"
-  verify_file: "ThreeHorseRaceNoUndefeateSplit/Verify.lean"
-  sanity_file: "ThreeHorseRaceNoUndefeateSplit/Sanity.lean"
+  verify_file: "HorizonLawUndefeatedHorseRaceBets/Verify.lean"
+  sanity_file: "HorizonLawUndefeatedHorseRaceBets/Sanity.lean"
 
 verification:
   status: "verified"
   compared_theorems: 2
   exact_claims: 6
   total_claims: 6
-  claims_counted_in: "ThreeHorseRaceNoUndefeateSplit/receipt.json"
+  claims_counted_in: "HorizonLawUndefeatedHorseRaceBets/receipt.json"
   sorry_count: 0
   native_decide_count: 0
   axioms: ["propext", "Classical.choice", "Quot.sound"]
@@ -238,7 +238,7 @@ review:
   notes: "No human mathematician has yet refereed the proof."
 
 alignment:
-  namespace: "ThreeHorseRaceNoUndefeateSplit"
+  namespace: "HorizonLawUndefeatedHorseRaceBets"
   theorems:
     - name: "winCount_multinomial"
       informal: "For m horses with positive win probabilities p_i that add up to 1, the win counts of n independent races are multinomial. Every record of winners has positive probability and win counts that add up to n, the probabilities of the records add up to 1, and for natural numbers k_i with sum n the probability of k_i wins for every horse i is n!/(∏ k_i!) · ∏ p_i^(k_i)."

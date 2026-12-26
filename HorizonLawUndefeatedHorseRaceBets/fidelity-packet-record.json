@@ -1,0 +1,74 @@
+{
+  "inputs_sha256": {
+    "Challenge.lean": "16408f6878f8ad68bd785cd5ba9cdaaf845dd13951c6e3f0b947a5d69e80ad5e",
+    "lake-manifest.json": "6ce6d42df714e4c2feca19643307f2f0c04cb37ec36ff571c1e9be1921ada856",
+    "lakefile.toml": "5f86495b64b47ba358b6c3fe4a138a45302e23354dcfd4d71292dc292d3576ac",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c"
+  },
+  "kind": "fidelity-packet-record",
+  "open_problems": [],
+  "packet_file_sha256": "0310d5e28e8bef98ecbdcdc95699c11742525fad80f8bc427896efdc7a29044b",
+  "rec": {
+    "footguns": [
+      {
+        "declaration": "HorizonLawUndefeatedHorseRaceBets.Undefeated",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "HorizonLawUndefeatedHorseRaceBets.edgeDepth",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "HorizonLawUndefeatedHorseRaceBets.edgeDepth",
+        "details": [
+          "iInf"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "HorizonLawUndefeatedHorseRaceBets.horizonScale",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      },
+      {
+        "declaration": "HorizonLawUndefeatedHorseRaceBets.lastHorizon",
+        "details": [
+          "SupSet.sSup"
+        ],
+        "kind": "junk_value_api"
+      },
+      {
+        "declaration": "HorizonLawUndefeatedHorseRaceBets.uniform_last_horizon",
+        "details": [
+          "HDiv.hDiv",
+          "HDiv.hDiv at Real"
+        ],
+        "kind": "division_operator"
+      }
+    ],
+    "nonvacuity": {
+      "HorizonLawUndefeatedHorseRaceBets.uniform_last_horizon": "True",
+      "HorizonLawUndefeatedHorseRaceBets.winCount_multinomial": "∃ (m : ℕ) (n : ℕ) (p : Fin m → ℝ) (_ : ∀ (i : Fin m), 0 < p i) (_ : ∑ i : Fin m, p i = 1), True"
+    },
+    "spec_module": "Challenge",
+    "statement_sha256": {
+      "HorizonLawUndefeatedHorseRaceBets.uniform_last_horizon": "504f7fdf2230ebc31070650b18b8dfb4c4fdf8f546b5062196f0451e1b8aba24",
+      "HorizonLawUndefeatedHorseRaceBets.winCount_multinomial": "ed0af0bef1488e63478d534aa8d57f4cd9225f1eed14a51af8b37a365ff1a766"
+    },
+    "status": "PASS"
+  },
+  "spec_file": "Challenge.lean",
+  "status": "PASS",
+  "target": "HorizonLawUndefeatedHorseRaceBets"
+}

@@ -81,7 +81,7 @@ The constants `c` and `C` are not given as numbers. No rate of convergence is pr
 
 - `Challenge.lean`, `Solution.lean`, `comparator.json`: statements, proofs and configuration for the
   comparator.
-- `ThreeHorseRaceNoUndefeateSplit/Defs.lean`: the definitions, the same as in `Challenge.lean`.
+- `HorizonLawUndefeatedHorseRaceBets/Defs.lean`: the definitions, the same as in `Challenge.lean`.
 - `Records.lean`, `HalfSpace.lean`, `Invariance.lean`, `Multinomial.lean`: records of races, medians and
   merging, odds and order, and the multinomial law.
 - `Lattice.lean`, `Gauss.lean`, `OneRace.lean`, `Edgeworth.lean`, `Binomial.lean`: the sign integral and the
@@ -134,8 +134,8 @@ print. The entries say where only the abstract was read and where the text was n
 
 ```sh
 lake exe cache get
-lake build ThreeHorseRaceNoUndefeateSplit Solution
-lake env lean ThreeHorseRaceNoUndefeateSplit/Verify.lean
+lake build HorizonLawUndefeatedHorseRaceBets Solution
+lake env lean HorizonLawUndefeatedHorseRaceBets/Verify.lean
 ```
 
 Companion page: https://mathdiscoveries.org/results/horizon-law-for-undefeated-horse-race-bets

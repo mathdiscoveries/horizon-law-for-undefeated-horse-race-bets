@@ -2,8 +2,8 @@
   "challenge_module": "Challenge",
   "solution_module": "Solution",
   "theorem_names": [
-    "ThreeHorseRaceNoUndefeateSplit.winCount_multinomial",
-    "ThreeHorseRaceNoUndefeateSplit.uniform_last_horizon"
+    "HorizonLawUndefeatedHorseRaceBets.winCount_multinomial",
+    "HorizonLawUndefeatedHorseRaceBets.uniform_last_horizon"
   ],
   "permitted_axioms": ["propext", "Classical.choice", "Quot.sound"],
   "enable_nanoda": false

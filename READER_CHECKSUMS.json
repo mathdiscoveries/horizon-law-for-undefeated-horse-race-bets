@@ -11,42 +11,42 @@
       "summary": "standalone reader metadata export"
     },
     {
-      "path": "README.md",
-      "source_sha256": "681b7cabab9ac7bbc0ae1ca8c81762970b35b22f86706471e8af70cd32020dae",
-      "source_lines": 141,
-      "reader_sha256": "ae7a3da2922cafab5e7a7313a64c3f299f2f940830032f3bdd7e18c324cf1d41",
-      "reader_lines": 143,
-      "summary": "reader checksum note added"
-    },
-    {
-      "path": "ThreeHorseRaceNoUndefeateSplit/fidelity-packet-record.json",
-      "source_sha256": "8f78e60b1ca4de30b6f5db8652459da81ec2270be2af709f2072667b66f8ee51",
+      "path": "HorizonLawUndefeatedHorseRaceBets/fidelity-packet-record.json",
+      "source_sha256": "3dc9f5301394eaf07bd5a55ce2a427f349d9a47dd785598f7d8a84ff85c8109d",
       "source_lines": 79,
-      "reader_sha256": "15e70c98b723f06728ec5185bf56891dac5538e0daa99cb9dbb2ddc48d298109",
+      "reader_sha256": "a8d6b7548422a4138bbcccef938f16512b320491427100dbe490d2f023ba4fe8",
       "reader_lines": 74,
       "summary": "standalone reader metadata export"
     },
     {
-      "path": "ThreeHorseRaceNoUndefeateSplit/fidelity.json",
-      "source_sha256": "2c53b7f759556a517488c4336721dfafb8f96cf2868bc7d5cd821f5009b9b780",
-      "source_lines": 266,
-      "reader_sha256": "8903f499f2c9d176ee7e8c7fcfd30d21baaf1560c9b780d5c4059575e62ed621",
+      "path": "HorizonLawUndefeatedHorseRaceBets/fidelity.json",
+      "source_sha256": "e31db1c861eaadaf44e30a96ab199d11f7a9f2da11f536e5b38d167f5516a55b",
+      "source_lines": 276,
+      "reader_sha256": "0ede72698873fef1647b90b896c6e8f4df6c2e1fd7fbf0ccd7a894987b3457bc",
       "reader_lines": 248,
       "summary": "standalone reader metadata export; reader prose normalized"
     },
     {
-      "path": "ThreeHorseRaceNoUndefeateSplit/receipt.json",
-      "source_sha256": "25d14b31a00bec77b05ff04de32411c5a98dd6bdeb3836948433ec9513321b6e",
+      "path": "HorizonLawUndefeatedHorseRaceBets/receipt.json",
+      "source_sha256": "8553d6ec5e8a993ce1a03a18b1cb050934a3ffaf00bd8a0ea0fe99cf2cd8434c",
       "source_lines": 2944,
-      "reader_sha256": "e1d1e2be6c105c17f4df2c2115ca43669314f6b27a2978cd299354e2f03f83a5",
+      "reader_sha256": "70178a47c0f9d3b92522019b5cc59f23f9b1afc3fc671d154520493f18d505cf",
       "reader_lines": 2736,
       "summary": "standalone reader metadata export"
     },
     {
+      "path": "README.md",
+      "source_sha256": "57a720ba4cdbfec9cae25e45b60d4d297f66d67395a3f520b43f897368eadcbc",
+      "source_lines": 141,
+      "reader_sha256": "4f866fd15f482b3392fec5aaa29092821f41c5b534da28b8e5e656e53648bb6d",
+      "reader_lines": 143,
+      "summary": "reader checksum note added"
+    },
+    {
       "path": "formalization.yaml",
-      "source_sha256": "95e87b5faf76ca287a26114f815fd2a819d54eab057cb5eea231057b78706bc1",
+      "source_sha256": "2335ad9cd28e49c8e2d8a5f0f70fab540f7d8a07180bb9f7f139b6254d384718",
       "source_lines": 245,
-      "reader_sha256": "7bb560c8faf4eaf68d11221b45954fd1b633710dbf9749f7f010795bca0ccee5",
+      "reader_sha256": "337dc5c3cfc0138c582d9245a1a2b0171c84d52fe30b70c17c92caa321a09cd1",
       "reader_lines": 246,
       "summary": "standalone reader metadata export; claim counts taken from the audit receipt"
     },

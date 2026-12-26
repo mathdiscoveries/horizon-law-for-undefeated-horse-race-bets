@@ -5,4 +5,4 @@ Authors: Tyler B. Hughes
 -/
 module
 
-public import ThreeHorseRaceNoUndefeateSplit
+public import HorizonLawUndefeatedHorseRaceBets
