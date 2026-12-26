@@ -1,0 +1,131 @@
+{
+  "schema_version": 2,
+  "discipline": "pure-math",
+  "sources_sha256": "dfb9049b68b63813c16e661d6a50867829042fc5b69195f684c209bfca8675a9",
+  "scope": {
+    "axiom_reports": 259,
+    "specification_definitions": 17,
+    "compared_theorems": 2,
+    "supporting": 257,
+    "note": "Verify.lean requests 259 distinct axiom reports, covering both compared theorems and 257 supporting results including sanity tests. The comparator checks 17 definition entries, comprising 11 written specifications and six generated auxiliaries. The kernel lists 70 local definition entries across the project. Definitions and generated helpers are not all queried separately."
+  },
+  "verdict": "PASS",
+  "blocking_reds": 0,
+  "claims": [
+    {
+      "id": "C1",
+      "claim_id": "C1",
+      "is_main": true,
+      "informal_statement": "\"There are absolute constants 0 < c <= C such that, for every integer m >= 3 and every probability vector p with p_1 >= p_2 >= ... >= p_m > 0, c Q(p) <= 1 + N(p) <= C Q(p), where Q(p) = ((1 - p_1)(1 - p_1 - p_2)^2)^(-1/3).\" \"In particular N(p) is finite.\". [Theorem context: Let m ≥ 3, with positive win probabilities that add up to 1 and positive odds. (1) The set of horizons with an undefeated bet and its supremum N(p) depend neither on the odds nor on the order of the horses. (2) For 0 < q < 1 the minimum in the definition of d(q) is attained, d(q) = 1/2 if q is irrational or q = 1/2, and d(q) ≥ 1/3. (3) There are constants 0 < c ≤ C, the same for all m, p and odds, such that for p in decreasing order N(p) is finite and c Q(p) ≤ 1 + N(p) ≤ C Q(p). (4) Fix m, two different horses, and 0 < q < 1. If the two horses have the probabilities (1 - r_j) q and (1 - r_j)(1 - q) and r_j → 0, then every N(p^(j)) is finite and r_j^(2/3) N(p^(j)) → (2 d(q))^(2/3) (2πq(1 - q))^(-1/3).]",
+      "lean_theorem": "ThreeHorseRaceNoUndefeateSplit.uniform_last_horizon",
+      "lean_statement_sha256": "c894f76110363468f5d8571b56413b75a766c4840bc8a819c9fcd4206c8d25c8",
+      "witness_coverage": "inapplicable",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Part 3 chooses positive ordered constants before m, p and the odds. Antitone permits equal entries. The first two indices are 0 and 1. The same clause proves boundedness and both bounds for one plus the real cast of the natural supremum."
+    },
+    {
+      "id": "C2",
+      "claim_id": "C2",
+      "is_main": true,
+      "informal_statement": "fix m >= 3 and q in (0,1), and let p^(j) be probability vectors with all entries positive in which two designated horses have probabilities (1 - r_j) q and (1 - r_j)(1 - q), and the other m - 2 horses have total probability r_j, with r_j -> 0. Then r_j^(2/3) N(p^(j)) -> (2 d(q))^(2/3) (2 pi q (1 - q))^(-1/3). [Theorem context: Let m ≥ 3, with positive win probabilities that add up to 1 and positive odds. (1) The set of horizons with an undefeated bet and its supremum N(p) depend neither on the odds nor on the order of the horses. (2) For 0 < q < 1 the minimum in the definition of d(q) is attained, d(q) = 1/2 if q is irrational or q = 1/2, and d(q) ≥ 1/3. (3) There are constants 0 < c ≤ C, the same for all m, p and odds, such that for p in decreasing order N(p) is finite and c Q(p) ≤ 1 + N(p) ≤ C Q(p). (4) Fix m, two different horses, and 0 < q < 1. If the two horses have the probabilities (1 - r_j) q and (1 - r_j)(1 - q) and r_j → 0, then every N(p^(j)) is finite and r_j^(2/3) N(p^(j)) → (2 d(q))^(2/3) (2πq(1 - q))^(-1/3).]",
+      "lean_theorem": "ThreeHorseRaceNoUndefeateSplit.uniform_last_horizon",
+      "lean_statement_sha256": "c894f76110363468f5d8571b56413b75a766c4840bc8a819c9fcd4206c8d25c8",
+      "witness_coverage": "inapplicable",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Part 4 fixes m, distinct labels and q before the sequences. The two masses sum to 1 − r j, so normalization gives exactly the residual mass, with no restriction on its allocation. The limit uses N itself, exponent 2/3 and the stated constant. Boundedness holds at each index."
+    },
+    {
+      "id": "C3",
+      "claim_id": "C3",
+      "is_main": false,
+      "informal_statement": "N(p) does not depend on the odds or on the order in which the horses are listed. [Theorem context: Let m ≥ 3, with positive win probabilities that add up to 1 and positive odds. (1) The set of horizons with an undefeated bet and its supremum N(p) depend neither on the odds nor on the order of the horses. (2) For 0 < q < 1 the minimum in the definition of d(q) is attained, d(q) = 1/2 if q is irrational or q = 1/2, and d(q) ≥ 1/3. (3) There are constants 0 < c ≤ C, the same for all m, p and odds, such that for p in decreasing order N(p) is finite and c Q(p) ≤ 1 + N(p) ≤ C Q(p). (4) Fix m, two different horses, and 0 < q < 1. If the two horses have the probabilities (1 - r_j) q and (1 - r_j)(1 - q) and r_j → 0, then every N(p^(j)) is finite and r_j^(2/3) N(p^(j)) → (2 d(q))^(2/3) (2πq(1 - q))^(-1/3).]",
+      "lean_theorem": "ThreeHorseRaceNoUndefeateSplit.uniform_last_horizon",
+      "lean_statement_sha256": "c894f76110363468f5d8571b56413b75a766c4840bc8a819c9fcd4206c8d25c8",
+      "witness_coverage": "inapplicable",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Part 1 equates the entire horizon sets and their suprema for every permutation and two arbitrary positive odds vectors. No sorting assumption is used."
+    },
+    {
+      "id": "C4",
+      "claim_id": "C4",
+      "is_main": false,
+      "informal_statement": "Define d(q) = 1/2 - min over t in D(q) of dist(t - (1 - 2q)/6, Z). Thus d(q) = 1/2 when q is irrational or q = 1/2, and d(q) >= 1/3 always. [Theorem context: Let m ≥ 3, with positive win probabilities that add up to 1 and positive odds. (1) The set of horizons with an undefeated bet and its supremum N(p) depend neither on the odds nor on the order of the horses. (2) For 0 < q < 1 the minimum in the definition of d(q) is attained, d(q) = 1/2 if q is irrational or q = 1/2, and d(q) ≥ 1/3. (3) There are constants 0 < c ≤ C, the same for all m, p and odds, such that for p in decreasing order N(p) is finite and c Q(p) ≤ 1 + N(p) ≤ C Q(p). (4) Fix m, two different horses, and 0 < q < 1. If the two horses have the probabilities (1 - r_j) q and (1 - r_j)(1 - q) and r_j → 0, then every N(p^(j)) is finite and r_j^(2/3) N(p^(j)) → (2 d(q))^(2/3) (2πq(1 - q))^(-1/3).]",
+      "lean_theorem": "ThreeHorseRaceNoUndefeateSplit.uniform_last_horizon",
+      "lean_statement_sha256": "c894f76110363468f5d8571b56413b75a766c4840bc8a819c9fcd4206c8d25c8",
+      "witness_coverage": "inapplicable",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Part 2 attains the infimum over the closed positive orbit in the unit circle, gives the asserted sufficient conditions for equality to one half and proves the lower bound for every q in the open interval."
+    },
+    {
+      "id": "C5",
+      "claim_id": "C5",
+      "is_main": false,
+      "informal_statement": "Let N_i be the number of races won by horse i, so (N_1,...,N_m) is multinomial with parameters n and p.",
+      "lean_theorem": "ThreeHorseRaceNoUndefeateSplit.winCount_multinomial",
+      "lean_statement_sha256": "9566df1e1792128669e12b366c9e0d915b69230c491759ff358ee6ccf37de9f2",
+      "witness_coverage": "required",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Every ordered record has positive product weight, the weights sum to one and the counts sum to n. For each count vector of total n the joint mass is the real cast of its multinomial coefficient times the product of probability powers.",
+      "nonvacuous_witness": "ThreeHorseRaceNoUndefeateSplit.Sanity.winCount_multinomial_nonvacuous"
+    },
+    {
+      "id": "C6",
+      "claim_id": "C6",
+      "is_main": true,
+      "informal_statement": "For every `m ≥ 3` and every probability vector `p` with `p_1 ≥ … ≥ p_m > 0`, one plus the longest horizon at which some fixed bet is undefeated, `1 + N(p)`, is up to absolute constant factors `((1 - p_1)(1 - p_1 - p_2)^2)^(-1/3)`. For fixed `m` and a fixed `q` in `(0,1)`, when two designated horses have probabilities `(1 - r) q` and `(1 - r)(1 - q)` and the total probability `r` of all the others tends to `0`, the limit of `r^(2/3) N(p)` is explicit. [Theorem context: Let m ≥ 3, with positive win probabilities that add up to 1 and positive odds. (1) The set of horizons with an undefeated bet and its supremum N(p) depend neither on the odds nor on the order of the horses. (2) For 0 < q < 1 the minimum in the definition of d(q) is attained, d(q) = 1/2 if q is irrational or q = 1/2, and d(q) ≥ 1/3. (3) There are constants 0 < c ≤ C, the same for all m, p and odds, such that for p in decreasing order N(p) is finite and c Q(p) ≤ 1 + N(p) ≤ C Q(p). (4) Fix m, two different horses, and 0 < q < 1. If the two horses have the probabilities (1 - r_j) q and (1 - r_j)(1 - q) and r_j → 0, then every N(p^(j)) is finite and r_j^(2/3) N(p^(j)) → (2 d(q))^(2/3) (2πq(1 - q))^(-1/3).]",
+      "lean_theorem": "ThreeHorseRaceNoUndefeateSplit.uniform_last_horizon",
+      "lean_statement_sha256": "c894f76110363468f5d8571b56413b75a766c4840bc8a819c9fcd4206c8d25c8",
+      "witness_coverage": "inapplicable",
+      "fidelity": "exact",
+      "counts_as_lean": true,
+      "justification": "Parts 3 and 4 give both sentences of the precise summary, including the additive one in the uniform estimate and a fixed dimension and split in the edge limit. This repeats C1 and C2."
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "ThreeHorseRaceNoUndefeateSplit.Undefeated",
+      "kind": "division_operator",
+      "justification": "beatProb is real. Its threshold is the real fraction 1/2, with equality allowed. The indicator counts only strict wins."
+    },
+    {
+      "declaration": "ThreeHorseRaceNoUndefeateSplit.edgeDepth",
+      "kind": "division_operator",
+      "justification": "The half and (1 − 2q)/6 are real fractions. The shift is taken to the unit circle only after division by six."
+    },
+    {
+      "declaration": "ThreeHorseRaceNoUndefeateSplit.edgeDepth",
+      "kind": "junk_value_api",
+      "justification": "orbitClosure_nonempty supplies a point, norms are nonnegative and edgeDepth_attained realizes the infimum on the compact orbit closure. Part 2 explicitly gives the minimizing point."
+    },
+    {
+      "declaration": "ThreeHorseRaceNoUndefeateSplit.horizonScale",
+      "kind": "division_operator",
+      "justification": "The exponent is the real negative third. rarity_pos and rpow_neg_third give a positive base and the inverse cube root identity."
+    },
+    {
+      "declaration": "ThreeHorseRaceNoUndefeateSplit.horizonScale",
+      "kind": "nat_truncating_sub",
+      "justification": "Both residuals subtract real coordinates from real one. Natural indices select the two largest entries and the natural square applies to the second residual only."
+    },
+    {
+      "declaration": "ThreeHorseRaceNoUndefeateSplit.lastHorizon",
+      "kind": "junk_value_api",
+      "justification": "The empty set has the specified value zero. uniform_upper proves boundedness before using Nat.sSup_mem. horizons_bddAbove does so at every sequence index and edge_lower supplies eventual nonemptiness in edge_limit_of_subset. Invariance already equates the sets."
+    },
+    {
+      "declaration": "ThreeHorseRaceNoUndefeateSplit.uniform_last_horizon",
+      "kind": "division_operator",
+      "justification": "The phase, half, third and the powers 2/3 and −1/3 use real division by positive numerals. The open q interval, rest_pos and the depth bound make all fractional-power bases positive."
+    },
+    {
+      "declaration": "ThreeHorseRaceNoUndefeateSplit.uniform_last_horizon",
+      "kind": "nat_truncating_sub",
+      "justification": "The differences involving q and r are real. The difference inside the norm is subtraction in the unit circle. The horizon is cast to a real before scaling."
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "How long can an undefeated bettor exist in a horse race? A uniform horizon law with an explicit edge constant"
+  description: "A race has m ≥ 3 horses with positive win probabilities that add up to 1. A bettor stakes fixed fractions of current wealth in n independent races, at fixed positive odds. The bet is undefeated if no other fixed bet ends with strictly more wealth with probability above 1/2, on the same results. N(p) is the last horizon n ≥ 1 with an undefeated bet, or 0 if there is none. Lean proves that c Q ≤ 1 + N(p) ≤ C Q for p in decreasing order, with Q = ((1 - p_1)(1 - p_1 - p_2)²)^(-1/3) and constants 0 < c ≤ C that do not depend on m or p. It also proves the limit of r^(2/3) N(p) when two horses have the probabilities (1 - r) q and (1 - r)(1 - q), with m and q in (0,1) fixed and r → 0. No cited theorem is a hypothesis. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/horizon-law-for-undefeated-horse-race-bets"
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.PR"]
+  msc2020: ["60C05", "91A60", "60F05"]
+
+sources:
+  - title: "The last horizon with an undefeated bet in a horse race"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/horizon-law-for-undefeated-horse-race-bets"
+    type: paper
+    location: "https://mathdiscoveries.org/results/horizon-law-for-undefeated-horse-race-bets"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Paper and companion page for the uniform horizon law and the edge limit proved here. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "Competitive optimality of logarithmic investment"
+    authors:
+      - "Robert M. Bell"
+      - "Thomas M. Cover"
+    id: "https://doi.org/10.1287/moor.5.2.161"
+    type: paper
+    location: "Theorem 1 and Corollary 2, p. 164; Mathematics of Operations Research 5(2), 1980, Zbl 0442.90120"
+    relationship: background
+    author_endorsement: n/a
+    note: "The bettor who maximizes expected log wealth, with capital multiplied by an independent uniform variable on [0,2], is not beaten with probability above 1/2. For the bet without this randomization the bound is 1/c for the probability that a rival reaches c times its wealth, and at c = 1 it says nothing about a majority."
+  - title: "Game-theoretic optimal portfolios"
+    authors:
+      - "Robert M. Bell"
+      - "Thomas M. Cover"
+    id: "https://doi.org/10.1287/mnsc.34.6.724"
+    type: paper
+    location: "Theorems 1 and 4 and conclusion, p. 733; Management Science 34(6), 1988, Zbl 0649.90014"
+    relationship: background
+    author_endorsement: n/a
+    note: "Sequential portfolios and fair randomization for general payoffs. The theorem on pure strategies has a condition on the derivative that the strict majority test does not satisfy."
+  - title: "Adaptive Bet-Hedging Revisited: Considerations of Risk and Time Horizon"
+    authors:
+      - "Omri Tal"
+      - "Tat Dat Tran"
+    id: "https://arxiv.org/abs/2003.06793"
+    type: paper
+    location: "Appendix G and Proposition 3"
+    relationship: background
+    author_endorsement: n/a
+    note: "A finite game with two environments and randomized starting sizes. It says nothing for three or more horses without randomization."
+  - title: "Exact Finite-Horizon Quantile Kelly for Repeated Multi-Outcome Events"
+    authors:
+      - "Christopher D. Long"
+    id: "https://arxiv.org/abs/2604.17577"
+    type: paper
+    location: "Corollary 3.5, Theorem 7.9 and Example 7.12"
+    relationship: background
+    author_endorsement: n/a
+    note: "The same multinomial outcomes, but one bettor maximizes a quantile of the final wealth. No comparison with every rival on the same outcomes."
+  - title: "The Kelly system maximizes median fortune"
+    authors:
+      - "Stewart N. Ethier"
+    id: "https://doi.org/10.1239/jap/1101840570"
+    type: paper
+    location: "Abstract; Journal of Applied Probability 41(4), 2004, Zbl 1062.60045"
+    relationship: background
+    author_endorsement: n/a
+    note: "Maximizing the median fortune, which does not compare two fortunes on the same outcomes. Only the abstract was read."
+  - title: "Competitive optimality in testing by betting via Bell-Cover randomization"
+    authors:
+      - "Aaditya Ramdas"
+    id: "https://arxiv.org/abs/2609.35714"
+    type: paper
+    location: "Theorem 3.5"
+    relationship: background
+    author_endorsement: n/a
+    note: "A guarantee with probability one half for a bet multiplied by an independent uniform variable on (0,2). It gives no such conclusion with the multiplier fixed at 1."
+  - title: "Game-Theoretic Optimal Portfolios for Jump Diffusions"
+    authors:
+      - "Alex Garivaltis"
+    id: "https://doi.org/10.3390/g10010008"
+    type: paper
+    location: "Abstract; Games 10(1), 2019"
+    relationship: background
+    author_endorsement: n/a
+    note: "A game between two investors in continuous time, with randomized starting wealth. It has no last horizon for bets without randomization. Only the abstract was read."
+  - title: "General notions of statistical depth function"
+    authors:
+      - "Yijun Zuo"
+      - "Robert Serfling"
+    id: "https://doi.org/10.1214/aos/1016218226"
+    type: paper
+    location: "Abstract"
+    relationship: background
+    author_endorsement: n/a
+    note: "General properties of depth functions, which include half-space depth. The abstract has no criterion for depth one half in a multinomial law. Only the abstract was read."
+  - title: "On the performance of some robust nonparametric location measures relative to a general notion of multivariate symmetry"
+    authors:
+      - "Yijun Zuo"
+      - "Robert Serfling"
+    id: "https://doi.org/10.1016/S0378-3758(99)00142-1"
+    type: paper
+    location: "Journal of Statistical Planning and Inference 84, 2000"
+    relationship: background
+    author_endorsement: n/a
+    note: "The source of the notion of half-space symmetry, a point of half-space depth at least one half. The text was not opened. It is cited from the account in arXiv:1604.07104."
+  - title: "The limit of finite sample breakdown point of Tukey's halfspace median for general data"
+    authors:
+      - "Xiaohui Liu"
+      - "Shihua Luo"
+      - "Yijun Zuo"
+    id: "https://arxiv.org/abs/1604.07104"
+    type: paper
+    location: "Section 1"
+    relationship: background
+    author_endorsement: n/a
+    note: "It recalls the definition of half-space symmetry, which is the condition for an undefeated bet applied to the win counts."
+  - title: "Characterizing angular symmetry and regression symmetry"
+    authors:
+      - "Peter J. Rousseeuw"
+      - "Anja Struyf"
+    id: "https://doi.org/10.1016/j.jspi.2003.06.015"
+    type: paper
+    location: "Lemma 1, Theorem 1 and Theorem 2"
+    relationship: background
+    author_endorsement: n/a
+    note: "The half-space depth of a point is at most one half plus half the mass at the point, with equality for angular symmetry. It has no statement on multinomial laws with a growing number of trials."
+  - title: "Multidimensional medians and uniqueness"
+    authors:
+      - "Yijun Zuo"
+    id: "https://doi.org/10.1016/j.csda.2013.03.020"
+    type: paper
+    location: "Abstract; Computational Statistics & Data Analysis 66, 2013"
+    relationship: background
+    author_endorsement: n/a
+    note: "Uniqueness of medians defined by depth. Only the abstract was read."
+  - title: "On the maximal halfspace depth of permutation-invariant distributions on the simplex"
+    authors:
+      - "Davy Paindaveine"
+      - "Germain Van Bever"
+    id: "https://arxiv.org/abs/1705.04974"
+    type: paper
+    location: "Abstract and introduction"
+    relationship: background
+    author_endorsement: n/a
+    note: "The largest half-space depth for a class of laws on the simplex. The laws are not multinomial counts with a growing number of trials."
+  - title: "Multi-dimensional social choice under frugal information: the Tukey median as Condorcet winner ex ante"
+    authors:
+      - "Klaus Nehring"
+      - "Clemens Puppe"
+    id: "https://publikationen.bibliothek.kit.edu/1000170727"
+    type: paper
+    location: "Section 1"
+    relationship: background
+    author_endorsement: n/a
+    note: "A link between Tukey medians and majority comparisons in social choice. It does not treat bets or multinomial counts."
+  - title: "Asymptotic Approximations for the Probability that a Sum of Lattice Random Vectors Lies in a Convex Set"
+    authors:
+      - "James K. Yarnold"
+    id: "https://doi.org/10.1214/aoms/1177692389"
+    type: paper
+    location: "Abstract"
+    relationship: background
+    author_endorsement: n/a
+    note: "A lattice expansion for convex sets with an application to the multinomial chi-square statistic. The abstract has no statement on a last horizon. Only the abstract was read."
+  - title: "Can You Do Better Than Kelly in the Short Run?"
+    authors:
+      - "Sid Browne"
+    id: "https://finance.martinsewell.com/money-management/Browne2000.pdf"
+    type: paper
+    location: "Corollary 1 and abstract"
+    relationship: background
+    author_endorsement: n/a
+    note: "A dynamic strategy for a diffusion against one fixed benchmark by a deadline. It has no horizon law for multinomial trials."
+  - title: "The quarter median"
+    authors:
+      - "Ludwig Baringhaus"
+      - "Rudolf Grübel"
+    id: "https://arxiv.org/abs/2206.11763"
+    type: paper
+    location: "Theorem 1 and abstract"
+    relationship: background
+    author_endorsement: n/a
+    note: "Medians defined by the quarter spaces of one orthogonal frame, which is part of the solution. An undefeated bet needs a condition on the half-spaces in every direction."
+
+lean:
+  version: "leanprover/lean4:v4.35.0"
+  mathlib_version: "v4.35.0"
+  target: "ThreeHorseRaceNoUndefeateSplit"
+  challenge_file: "Challenge.lean"
+  solution_file: "Solution.lean"
+  comparator_config: "comparator.json"
+  verify_file: "ThreeHorseRaceNoUndefeateSplit/Verify.lean"
+  sanity_file: "ThreeHorseRaceNoUndefeateSplit/Sanity.lean"
+
+verification:
+  status: "verified"
+  compared_theorems: 2
+  exact_claims: 6
+  total_claims: 6
+  claims_counted_in: "ThreeHorseRaceNoUndefeateSplit/receipt.json"
+  sorry_count: 0
+  native_decide_count: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  human_refereed: false
+  disclosure: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+
+related_formalizations: []
+
+status:
+  scope: "Both compared statements are proved, with no external hypothesis."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "Lean 4 and Mathlib"
+      tool_setup: "Lean checks the proofs and reports the axioms of the library theorems."
+      prompting_notes: "The statements were written from the source statement. The proofs follow the outline of the written proof, and sources/lean-proof.md names the steps that take another route."
+  spend_usd: "not tracked"
+  notes: "AI systems handled mathematical discovery, proof drafting and Lean 4 formalization. The human author built and operated the automated workflow and oversees release decisions. The Lean 4 kernel checked the library and Verify.lean reported the axioms. Challenge.lean contains sorry placeholders for the comparator. Specific AI model names and versions are not included in this archive."
+
+fidelity:
+  divergences: "Horses and races are numbered from 0. The last horizon is a supremum in the natural numbers, which Lean sets to 0 for an unbounded set, so parts 3 and 4 of uniform_last_horizon also prove that the set is bounded above. d(q) is written with an infimum, and part 2 proves that the minimum is attained. Some parts say more than the source: part 1 allows any two vectors of positive odds, and in part 4 the odds may change along the sequence. The constants of part 3 are not given as numbers, as in the source. The upper bound for three horses is proved by another route than in the written proof."
+
+review:
+  status: unchecked
+  reviewers: []
+  notes: "No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "ThreeHorseRaceNoUndefeateSplit"
+  theorems:
+    - name: "winCount_multinomial"
+      informal: "For m horses with positive win probabilities p_i that add up to 1, the win counts of n independent races are multinomial. Every record of winners has positive probability and win counts that add up to n, the probabilities of the records add up to 1, and for natural numbers k_i with sum n the probability of k_i wins for every horse i is n!/(∏ k_i!) · ∏ p_i^(k_i)."
+    - name: "uniform_last_horizon"
+      informal: "Let m ≥ 3, with positive win probabilities that add up to 1 and positive odds. (1) The set of horizons with an undefeated bet and its supremum N(p) depend neither on the odds nor on the order of the horses. (2) For 0 < q < 1 the minimum in the definition of d(q) is attained, d(q) = 1/2 if q is irrational or q = 1/2, and d(q) ≥ 1/3. (3) There are constants 0 < c ≤ C, the same for all m, p and odds, such that for p in decreasing order N(p) is finite and c Q(p) ≤ 1 + N(p) ≤ C Q(p). (4) Fix m, two different horses, and 0 < q < 1. If the two horses have the probabilities (1 - r_j) q and (1 - r_j)(1 - q) and r_j → 0, then every N(p^(j)) is finite and r_j^(2/3) N(p^(j)) → (2 d(q))^(2/3) (2πq(1 - q))^(-1/3)."

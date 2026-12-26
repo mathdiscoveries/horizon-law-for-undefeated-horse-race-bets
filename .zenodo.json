@@ -1,0 +1,117 @@
+{
+  "creators": [
+    {
+      "name": "Hughes, Tyler B.",
+      "orcid": "0000-0001-6221-9014"
+    }
+  ],
+  "title": "How long can an undefeated bettor exist in a horse race? A uniform horizon law with an explicit edge constant",
+  "description": "<p>A race has m ≥ 3 horses. Horse i wins with probability p_i > 0, and these probabilities add up to 1. In n independent races a bettor stakes fixed fractions of current wealth on the horses, at fixed positive odds. The bet is undefeated at horizon n if no other fixed bet ends with strictly more wealth with probability above 1/2, on the same race results. N(p) is the last horizon n ≥ 1 at which an undefeated bet exists, and it is 0 if there is none.</p><p>This Lean 4 package proves two statements. (1) The numbers of wins are multinomial. (2) The horizon law. N(p) depends neither on the odds nor on the order of the horses. There are constants 0 &lt; c ≤ C, independent of m and p, such that c Q ≤ 1 + N(p) ≤ C Q for all p in decreasing order, where Q = ((1 - p_1)(1 - p_1 - p_2)²)^(-1/3). If two designated horses have the probabilities (1 - r)q and (1 - r)(1 - q) with q in (0,1) fixed, m is fixed and r tends to 0, then r^(2/3) N(p) tends to (2d(q))^(2/3) (2πq(1 - q))^(-1/3). Here d(q) is a number between 1/3 and 1/2 that is defined by the multiples of q modulo 1. It equals 1/2 if q is irrational or q = 1/2.</p><p>The proofs use no cited theorem as a hypothesis and only the axioms propext, Classical.choice and Quot.sound. The constants c and C are not given as numbers.</p><p>Generated and checked by AI systems. No human mathematician has yet refereed the proof.</p>",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "apache-2.0",
+  "language": "eng",
+  "keywords": [
+    "Lean 4",
+    "formalized mathematics",
+    "theorem proving",
+    "Kelly criterion",
+    "horse race",
+    "competitive optimality",
+    "multinomial distribution",
+    "half-space depth"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://mathdiscoveries.org/results/horizon-law-for-undefeated-horse-race-bets",
+      "relation": "isSupplementTo",
+      "resource_type": "other"
+    },
+    {
+      "identifier": "10.1287/moor.5.2.161",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1287/mnsc.34.6.724",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:2003.06793",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2604.17577",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1239/jap/1101840570",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:2609.35714",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.3390/g10010008",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1214/aos/1016218226",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/S0378-3758(99)00142-1",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:1604.07104",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "10.1016/j.jspi.2003.06.015",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/j.csda.2013.03.020",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:1705.04974",
+      "relation": "references",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "https://publikationen.bibliothek.kit.edu/1000170727",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1214/aoms/1177692389",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://finance.martinsewell.com/money-management/Browne2000.pdf",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "arXiv:2206.11763",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ],
+  "notes": "Generated and checked by AI systems; the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs. No human mathematician has yet refereed the proof."
+}
