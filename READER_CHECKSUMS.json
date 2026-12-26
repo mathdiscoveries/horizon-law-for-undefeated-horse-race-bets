@@ -3,6 +3,14 @@
   "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that the audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does.",
   "files": [
     {
+      "path": "CITATION.cff",
+      "source_sha256": "1cc0bf4097807182958972c24896e5b07c10dfb3280f9a62df933857a4e8f74d",
+      "source_lines": 10,
+      "reader_sha256": "8f6ed83ad908e92ec2c5a2e51a01a734b6661aeba381217c0b0437c912a58933",
+      "reader_lines": 11,
+      "summary": "standalone reader metadata export"
+    },
+    {
       "path": "README.md",
       "source_sha256": "681b7cabab9ac7bbc0ae1ca8c81762970b35b22f86706471e8af70cd32020dae",
       "source_lines": 141,
@@ -20,18 +28,18 @@
     },
     {
       "path": "ThreeHorseRaceNoUndefeateSplit/fidelity.json",
-      "source_sha256": "46a933be3cccd1a4c02ebe7fbccff2d640d2a6b6061036597300df2040f407db",
-      "source_lines": 149,
-      "reader_sha256": "87eada57a59a76d8b56f120cf9aefb3c861a7486fcfb5f725ec0454c6d3d5587",
-      "reader_lines": 131,
+      "source_sha256": "2c53b7f759556a517488c4336721dfafb8f96cf2868bc7d5cd821f5009b9b780",
+      "source_lines": 266,
+      "reader_sha256": "8903f499f2c9d176ee7e8c7fcfd30d21baaf1560c9b780d5c4059575e62ed621",
+      "reader_lines": 248,
       "summary": "standalone reader metadata export; reader prose normalized"
     },
     {
       "path": "ThreeHorseRaceNoUndefeateSplit/receipt.json",
-      "source_sha256": "e8d281f7c807636304a161d5bb9fae2ca45779488dffaa15a9eeb61c29053e4b",
-      "source_lines": 2890,
-      "reader_sha256": "ed7b549df9d53a8a0bb2168fe9ba7e8272d3d2585560cdf4579d0ed5d00133cc",
-      "reader_lines": 2735,
+      "source_sha256": "25d14b31a00bec77b05ff04de32411c5a98dd6bdeb3836948433ec9513321b6e",
+      "source_lines": 2944,
+      "reader_sha256": "e1d1e2be6c105c17f4df2c2115ca43669314f6b27a2978cd299354e2f03f83a5",
+      "reader_lines": 2736,
       "summary": "standalone reader metadata export"
     },
     {

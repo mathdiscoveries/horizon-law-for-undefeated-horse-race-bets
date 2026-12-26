@@ -474,6 +474,7 @@
     "spec_comparator_checked": 19,
     "spec_comparator_theorems_checked": 2,
     "spec_comparator_definitions_checked": 17,
+    "spec_helpers_compared": [],
     "spec_mismatches": []
   },
   "kernel_fidelity": {
