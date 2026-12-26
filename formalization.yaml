@@ -187,7 +187,7 @@ sources:
     location: "Theorem 1 and abstract"
     relationship: background
     author_endorsement: n/a
-    note: "Medians defined by the quarter spaces of one orthogonal frame, which is part of the solution. An undefeated bet needs a condition on the half-spaces in every direction."
+    note: "Their quarter medians are defined by the quarter spaces of an orthogonal frame, which their definition chooses together with the median. This formalization does not use quarter medians. An undefeated bet needs a condition on the half-spaces in every direction."
 
 lean:
   version: "leanprover/lean4:v4.35.0"
