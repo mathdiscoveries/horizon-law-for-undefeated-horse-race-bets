@@ -2,12 +2,14 @@
   "schema_version": 2,
   "discipline": "econ-finance",
   "sources_sha256": "9d82a7364d65579af47c0f0e8119dc8322420b00ada646b0f0961b18e5c2fb99",
+  "verdict": "PASS",
+  "blocking_reds": 0,
   "scope": {
     "axiom_reports": 259,
-    "specification_definitions": 17,
+    "specification_definitions": 11,
     "compared_theorems": 2,
     "supporting": 257,
-    "note": "Verify.lean has 259 distinct axiom queries, covering 2 compared theorems and 257 supporting results. The comparator checks 17 definition entries including 6 generated helpers. The packet exposes 11 domain definitions. The 70 entries on the trusted definition surface do not each have a standalone axiom query."
+    "note": "HorizonLawUndefeatedHorseRaceBets/Verify.lean runs standalone #print axioms on 259 theorems (the 2 compared theorems in Main.lean, 37 sanity and witness theorems in Sanity.lean, and 220 supporting library theorems across the remaining modules), all depending only on propext, Classical.choice, and Quot.sound. The 47 user-written public definitions and structures (11 specification definitions in Challenge.lean and Defs.lean, plus 36 internal library definitions and structures) and 23 compiler-generated auxiliary terms in the trusted definition surface do not have standalone #print axioms queries; those referenced by the 259 theorems are checked transitively."
   },
   "claims": [
     {
@@ -19,7 +21,7 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "justification": "Part 3 chooses 0 < c ≤ C before m, p and o. Antitone allows ties. The two real bounds include 1 and the horizon set is proved bounded above."
+      "justification": "Part 3 of uniform_last_horizon quantifies ∃ c C : ℝ, 0 < c ∧ c ≤ C outside ∀ m (hm : 3 ≤ m) p o with positive probabilities summing to 1, positive odds, and Antitone p (0-indexed decreasing order), and proves BddAbove (horizons p o) together with c * horizonScale hm p ≤ 1 + (lastHorizon p o : ℝ) ≤ C * horizonScale hm p. BddAbove rules out the unbounded-set sSup = 0 fallback while sSup ∅ = 0 matches N(p) = 0 when no undefeated bet exists. No cited premise is assumed; outer binders are 0 so top-level witness coverage is inapplicable, and Sanity.uniform_last_horizon_parts_one_three_nonvacuous witnesses the inner hypothesis block."
     },
     {
       "id": "C2",
@@ -30,7 +32,7 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "justification": "Part 4 fixes m, distinct u and v, and q before the sequences. Normalization forces remaining mass r j. Its allocation and the positive odds may vary. The limit scales N itself by the real power 2/3 and has the stated constant."
+      "justification": "Part 4 of uniform_last_horizon fixes m ≥ 3, distinct indices u ≠ v : Fin m, and 0 < q < 1, takes arbitrary sequences r : ℕ → ℝ and p, o : ℕ → Fin m → ℝ with positive entries, ∑_i p j i = 1, p j u = (1 - r j) * q, p j v = (1 - r j) * (1 - q) (forcing the remaining m - 2 coordinates to sum to r j ∈ (0, 1) with arbitrary j-dependent split), and Tendsto r atTop (𝓝 0), and proves both ∀ j, BddAbove (horizons (p j) (o j)) and Tendsto (fun j => r j ^ (2 / 3) * (lastHorizon (p j) (o j) : ℝ)) atTop (𝓝 ((2 * edgeDepth q) ^ (2 / 3) * (2 * Real.pi * q * (1 - q)) ^ (-(1 / 3)))). No cited premise is assumed; Sanity.uniform_last_horizon_part_four_nonvacuous witnesses the inner hypothesis block."
     },
     {
       "id": "C3",
@@ -41,7 +43,7 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "justification": "Part 1 gives equality of the entire horizon sets and their suprema for any permutation and any two positive odds vectors."
+      "justification": "Part 1 of uniform_last_horizon proves that for all m ≥ 3, positive probability vectors p summing to 1, any permutation σ : Equiv.Perm (Fin m), and any two positive odds vectors o and o', both horizons (p ∘ σ) o' = horizons p o and lastHorizon (p ∘ σ) o' = lastHorizon p o. No cited premise is assumed; Sanity.uniform_last_horizon_parts_one_three_nonvacuous witnesses the inner hypothesis block with nontrivial σ and o ≠ o'."
     },
     {
       "id": "C4",
@@ -52,7 +54,7 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "justification": "Part 2 exhibits a minimizer in the positive orbit closure, identifies the value there, and proves both the implication for equality and the lower bound for every 0 < q < 1."
+      "justification": "Part 2 of uniform_last_horizon proves for every q ∈ (0, 1) that the minimum over orbitClosure q in edgeDepth q is attained at some t ∈ orbitClosure q with edgeDepth q = 1 / 2 - ‖t - (((1 - 2 * q) / 6 : ℝ) : UnitAddCircle)‖, that Irrational q ∨ q = 1 / 2 → edgeDepth q = 1 / 2, and that 1 / 3 ≤ edgeDepth q. No cited premise is assumed; Sanity.uniform_last_horizon_part_two_nonvacuous, Sanity.edgeDepth_half, and Sanity.edgeDepth_third witness the inner hypotheses."
     },
     {
       "id": "C5",
@@ -63,8 +65,8 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "required",
-      "justification": "The record weights sum to one and every record has total count n. Each natural count vector of total n has mass equal to its multinomial coefficient times the product of the corresponding powers of p.",
-      "nonvacuous_witness": "HorizonLawUndefeatedHorseRaceBets.Sanity.winCount_multinomial_nonvacuous"
+      "nonvacuous_witness": "HorizonLawUndefeatedHorseRaceBets.Sanity.winCount_multinomial_nonvacuous",
+      "justification": "winCount_multinomial proves for all m, n : ℕ and positive p : Fin m → ℝ summing to 1 that every record w : Fin n → Fin m has positive recordProb p w and ∑ i, winCount w i = n, that ∑ w, recordProb p w = 1, and that for every k : Fin m → ℕ with ∑ i, k i = n, the probability of winCount w = k equals (Nat.multinomial Finset.univ k : ℝ) * ∏ i, p i ^ k i. No cited premise is assumed; outer binders are witnessed by Sanity.winCount_multinomial_nonvacuous."
     },
     {
       "id": "C6",
@@ -75,174 +77,150 @@
       "fidelity": "exact",
       "counts_as_lean": true,
       "witness_coverage": "inapplicable",
-      "justification": "Parts 3 and 4 together give the precise restatement of C1 and C2, including the additive 1 in the bound and fixed m and q in the limit."
-    }
-  ],
-  "domain_model_checks": [
-    {
-      "decl": "HorizonLawUndefeatedHorseRaceBets.winCount",
-      "discipline": "econ-finance",
-      "canonical_reference": "Cover and Thomas, Elements of Information Theory, 2nd ed., Wiley (2006), §11.1, The Method of Types. The setting and definitions introduce N_i as the number of wins of horse i.",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "Counts the positions t in the finite record w at which w(t) equals i. A horse absent from the record has count zero."
-    },
-    {
-      "decl": "HorizonLawUndefeatedHorseRaceBets.recordProb",
-      "discipline": "econ-finance",
-      "canonical_reference": "Cover and Thomas, Elements of Information Theory, 2nd ed., Wiley (2006), §11.1, The Method of Types. The setting and definitions introduce independent races with the same win probabilities p_i in every race.",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "Multiplies p(w(t)) over all positions t in w. The empty product is one. The formula accepts any real vector p without checking signs or normalization."
-    },
-    {
-      "decl": "HorizonLawUndefeatedHorseRaceBets.horizonScale",
-      "discipline": "econ-finance",
-      "canonical_reference": "Defined by this work. The uniform two-sided bound defines Q(p) in terms of the first two entries. See also the notation at the start of the proof.",
-      "restrictions": [],
-      "stated_in": [
-        "theorem"
-      ],
-      "fidelity": "exact",
-      "notes": "Given m ≥ 3, raises (1 − p(0))(1 − p(0) − p(1))² to the real power −1/3. The dimension proof permits both indices. The formula imposes no ordering or probability conditions on p."
-    },
-    {
-      "decl": "HorizonLawUndefeatedHorseRaceBets.edgeDepth",
-      "discipline": "econ-finance",
-      "canonical_reference": "Defined by this work. The setting and definitions introduce d(q) as the depth determined by the distance to the shifted orbit. See also §7 of the proof.",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "For any real q, subtracts from one half the infimum over the orbit closure of the circle norm of t minus the class of (1 − 2q)/6."
-    },
-    {
-      "decl": "HorizonLawUndefeatedHorseRaceBets.orbitClosure",
-      "discipline": "econ-finance",
-      "canonical_reference": "Walters, An Introduction to Ergodic Theory, Springer (1982), Chapter 5, on orbits in topological dynamics. The setting and definitions introduce D(q) as the closure of the positive multiples of q. See also §7 of the proof.",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "Takes the closure in ℝ/ℤ of the classes of (n + 1)q for natural n starting at zero. The parameter q is any real number."
-    },
-    {
-      "decl": "HorizonLawUndefeatedHorseRaceBets.lastHorizon",
-      "discipline": "econ-finance",
-      "canonical_reference": "Defined by this work. The setting and definitions introduce N(p) as the supremum of the eligible horizons, with zero for the empty set.",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "Takes the natural-number supremum of horizons p o. It returns the maximum for a bounded nonempty set and zero for an empty or unbounded set."
-    },
-    {
-      "decl": "HorizonLawUndefeatedHorseRaceBets.horizons",
-      "discipline": "econ-finance",
-      "canonical_reference": "Defined by this work. The setting and definitions introduce the set of positive integers defining N(p). See also §1 of the proof.",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "Includes exactly the natural numbers n ≥ 1 for which some vector b satisfies both IsBet and Undefeated at n with p and o. The choice of b can depend on n."
-    },
-    {
-      "decl": "HorizonLawUndefeatedHorseRaceBets.Undefeated",
-      "discipline": "econ-finance",
-      "canonical_reference": "Defined by this work. The setting and definitions introduce the undefeated condition against every bet in the closed simplex. See also Lemma 1.",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "Requires beatProb n p o b c ≤ 1/2 for every c satisfying IsBet. Equality is allowed. The predicate places no separate IsBet condition on b."
-    },
-    {
-      "decl": "HorizonLawUndefeatedHorseRaceBets.beatProb",
-      "discipline": "econ-finance",
-      "canonical_reference": "Defined by this work. The setting and definitions introduce the strict comparison P(W_c > W_b) on common race results.",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "Sums recordProb p w over all records of length n on which c has strictly greater finalWealth than b with the same o and w. Ties contribute zero. The vectors are unrestricted."
-    },
-    {
-      "decl": "HorizonLawUndefeatedHorseRaceBets.finalWealth",
-      "discipline": "econ-finance",
-      "canonical_reference": "Cover and Thomas, Elements of Information Theory, 2nd ed., Wiley (2006), §6.1, The Horse Race. The setting and definitions introduce W_b for fixed stakes, fixed odds and one initial unit.",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "Multiplies (b(i)o(i)) raised to winCount w i over all i. The vectors b and o are arbitrary real vectors. A zero count contributes one even if the base is zero."
-    },
-    {
-      "decl": "HorizonLawUndefeatedHorseRaceBets.IsBet",
-      "discipline": "econ-finance",
-      "canonical_reference": "Cover and Thomas, Elements of Information Theory, 2nd ed., Wiley (2006), §6.1, The Horse Race. The setting and definitions introduce the closed simplex of stake fractions b_i.",
-      "restrictions": [],
-      "stated_in": [
-        "definition"
-      ],
-      "fidelity": "exact",
-      "notes": "Requires every real entry of b to be nonnegative and their sum to be one. Zero stakes are allowed."
+      "justification": "Parts 3 and 4 of uniform_last_horizon together prove the exact two-sentence summary in full strength, matching C1 for the uniform two-sided bound on 1 + N(p) with absolute constants independent of m, p, and o, and matching C2 for the explicit edge limit of r^(2/3) N(p) at fixed m ≥ 3 and fixed q ∈ (0, 1). As noted in the informal claim ledger, the shorter headline omitting 1 + and fixed m, q is neither claimed nor formalized. No cited premise is assumed."
     }
   ],
   "footgun_signoffs": [
     {
       "declaration": "HorizonLawUndefeatedHorseRaceBets.Undefeated",
       "kind": "division_operator",
-      "justification": "The threshold is the real fraction 1/2. Its denominator is nonzero and the weak inequality accepts equality."
+      "justification": "Uses real division 1 / 2 (HDiv.hDiv on ℝ) with nonzero constant denominator 2."
     },
     {
       "declaration": "HorizonLawUndefeatedHorseRaceBets.edgeDepth",
       "kind": "division_operator",
-      "justification": "Both 1/2 and (1 − 2q)/6 are real fractions with fixed nonzero denominators. The shift enters the circle after division."
+      "justification": "Uses real divisions 1 / 2 and (1 - 2 * q) / 6 (HDiv.hDiv on ℝ) with nonzero constant denominators 2 and 6."
     },
     {
       "declaration": "HorizonLawUndefeatedHorseRaceBets.edgeDepth",
       "kind": "junk_value_api",
-      "justification": "The class of q belongs to the orbit closure and all norms are bounded below by zero. In Rotation.lean, edgeDepth_attained proves attainment and the value by compactness and continuity."
+      "justification": "Real iInf over orbitClosure q is guarded: orbitClosure q is nonempty (containing q mod 1), norms are nonnegative, and part 2 of uniform_last_horizon proves attainment of the minimum on orbitClosure q for 0 < q < 1."
     },
     {
       "declaration": "HorizonLawUndefeatedHorseRaceBets.horizonScale",
       "kind": "division_operator",
-      "justification": "The exponent is explicitly −(1/3) in ℝ. Under the uniform bound hypotheses, rest_pos and rarity_pos give positive residual mass and a positive base."
+      "justification": "Uses real division -(1 / 3) (HDiv.hDiv on ℝ) with nonzero constant denominator 3 in the Real.rpow exponent; under the hypotheses of part 3 of uniform_last_horizon the base is strictly positive."
     },
     {
       "declaration": "HorizonLawUndefeatedHorseRaceBets.horizonScale",
       "kind": "nat_truncating_sub",
-      "justification": "The entries of p have type ℝ, so both subtractions are real. The natural numbers 0 and 1 select finite indices."
+      "justification": "Static-scanner false positive: 1 - p ⟨0, ...⟩ and 1 - p ⟨0, ...⟩ - p ⟨1, ...⟩ are real subtractions on ℝ, not truncating natural-number subtraction."
     },
     {
       "declaration": "HorizonLawUndefeatedHorseRaceBets.lastHorizon",
       "kind": "junk_value_api",
-      "justification": "Natural sSup gives the intended zero for an empty set. Parts 3 and 4 prove boundedness, excluding the unbounded default. Part 1 compares the sets themselves. The proof of edge_limit_of_subset obtains eventual membership from edge_lower and boundedness."
+      "justification": "sSup on Set ℕ returns 0 on the empty set (matching N(p) = 0 when no undefeated bet exists at any n ≥ 1), while the unbounded-set fallback sSup S = 0 is excluded by explicit BddAbove (horizons p o) conjuncts in parts 3 and 4 of uniform_last_horizon (and part 1 proves equality of horizons sets directly)."
     },
     {
       "declaration": "HorizonLawUndefeatedHorseRaceBets.uniform_last_horizon",
       "kind": "division_operator",
-      "justification": "The denominators 2, 3 and 6 are nonzero reals. Both fractional exponents are real, and 0 < q < 1 gives 2πq(1 − q) > 0. The remaining mass is positive by normalization and strict positivity outside the pair."
+      "justification": "All divisions in the statement (1 / 2, (1 - 2 * q) / 6, 1 / 3, 2 / 3, -(1 / 3)) are real divisions (HDiv.hDiv on ℝ) by nonzero constants 2, 3, and 6."
     },
     {
       "declaration": "HorizonLawUndefeatedHorseRaceBets.uniform_last_horizon",
       "kind": "nat_truncating_sub",
-      "justification": "The phase uses real subtraction followed by subtraction in the additive circle. The residuals 1 − r j and 1 − q are real. No natural subtraction occurs in these expressions."
+      "justification": "Static-scanner false positive: all subtractions in uniform_last_horizon operate on ℝ or UnitAddCircle, not ℕ."
     }
   ],
-  "verdict": "PASS",
-  "blocking_reds": 0
+  "domain_model_checks": [
+    {
+      "decl": "HorizonLawUndefeatedHorseRaceBets.IsBet",
+      "discipline": "econ-finance",
+      "canonical_reference": "Cover and Thomas, Elements of Information Theory, 2nd ed., Wiley, 2006, Section 6.1 (The Horse Race); stated in the Setting and definitions section of the paper.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "For any m : ℕ and b : Fin m → ℝ, IsBet b holds iff ∀ i, 0 ≤ b i and ∑ i, b i = 1. The definition assumes no lower bound on m (for m = 0 the empty sum is 0 ≠ 1) and allows zero entries b i = 0; uniform_last_horizon assumes 3 ≤ m."
+    },
+    {
+      "decl": "HorizonLawUndefeatedHorseRaceBets.winCount",
+      "discipline": "econ-finance",
+      "canonical_reference": "Feller, An Introduction to Probability Theory and Its Applications, Vol. 1, 3rd ed., Wiley, 1968, Chapter VI, Section 9 (The Multinomial Distribution); stated in the Setting and definitions section of the paper.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "For any m, n : ℕ, w : Fin n → Fin m, and i : Fin m, winCount w i is the cardinality in ℕ of the finite set (Finset.univ.filter fun t => w t = i). The definition imposes no lower bound on m or n (when n = 0 the count is 0); uniform_last_horizon assumes 3 ≤ m."
+    },
+    {
+      "decl": "HorizonLawUndefeatedHorseRaceBets.recordProb",
+      "discipline": "econ-finance",
+      "canonical_reference": "Feller, An Introduction to Probability Theory and Its Applications, Vol. 1, 3rd ed., Wiley, 1968, Chapter VI, Section 9 (The Multinomial Distribution); stated in the Setting and definitions section of the paper.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "For any m, n : ℕ, p : Fin m → ℝ, and w : Fin n → Fin m, recordProb p w is the finite product ∏ t : Fin n, p (w t) in ℝ (equal to 1 when n = 0). The definition assumes nothing about the signs or sum of p and imposes no lower bound on m or n; positivity of p and ∑ i, p i = 1 are assumed by winCount_multinomial and uniform_last_horizon."
+    },
+    {
+      "decl": "HorizonLawUndefeatedHorseRaceBets.finalWealth",
+      "discipline": "econ-finance",
+      "canonical_reference": "Cover and Thomas, Elements of Information Theory, 2nd ed., Wiley, 2006, Section 6.1 (The Horse Race); stated in the Setting and definitions section of the paper.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "For any m, n : ℕ, o, b : Fin m → ℝ, and w : Fin n → Fin m, finalWealth o b w is ∏ i : Fin m, (b i * o i) ^ winCount w i in ℝ using natural-number exponentiation (so 0 ^ 0 = 1 when b i * o i = 0 and winCount w i = 0, and the empty product is 1 when m = 0). The definition assumes nothing about the signs or sums of o or b; positivity of o is assumed by uniform_last_horizon."
+    },
+    {
+      "decl": "HorizonLawUndefeatedHorseRaceBets.beatProb",
+      "discipline": "econ-finance",
+      "canonical_reference": "Bell and Cover, Competitive optimality of logarithmic investment, Math. Oper. Res. 5(2), 1980, Theorem 1 and Corollary 2, p. 164; stated in the Setting and definitions section of the paper.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "For any m, n : ℕ and p, o, b, c : Fin m → ℝ, beatProb n p o b c sums recordProb p w over all w : Fin n → Fin m satisfying finalWealth o b w < finalWealth o c w (strict inequality, so ties contribute 0). The definition assumes nothing about the signs or sums of p, o, b, or c; positivity and unit sum of p and positivity of o are assumed by uniform_last_horizon."
+    },
+    {
+      "decl": "HorizonLawUndefeatedHorseRaceBets.Undefeated",
+      "discipline": "econ-finance",
+      "canonical_reference": "Bell and Cover, Competitive optimality of logarithmic investment, Math. Oper. Res. 5(2), 1980, Theorem 1 and Corollary 2, p. 164 (unrandomized specialization of competitive optimality); defined in the Setting and definitions section of the paper.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "For any m, n : ℕ and p, o, b : Fin m → ℝ, Undefeated n p o b holds iff beatProb n p o b c ≤ 1 / 2 (real division by 2) for every c : Fin m → ℝ satisfying IsBet c. The definition itself assumes nothing about m, n, p, o, or whether b satisfies IsBet; positivity and unit sum of p, positivity of o, and 3 ≤ m are assumed by uniform_last_horizon."
+    },
+    {
+      "decl": "HorizonLawUndefeatedHorseRaceBets.horizons",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work; stated in the Setting and definitions section of the paper.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "For any m : ℕ and p, o : Fin m → ℝ, horizons p o is the set of natural numbers n satisfying 1 ≤ n and ∃ b : Fin m → ℝ, IsBet b ∧ Undefeated n p o b. The definition assumes nothing about m, p, or o; 3 ≤ m, positivity and unit sum of p, and positivity of o are assumed by uniform_last_horizon."
+    },
+    {
+      "decl": "HorizonLawUndefeatedHorseRaceBets.lastHorizon",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work; stated in the Setting and definitions section of the paper.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "For any m : ℕ and p, o : Fin m → ℝ, lastHorizon p o is sSup (horizons p o) in ℕ. On Set ℕ, sSup returns the maximum element when the set is nonempty and bounded above, and returns 0 both when the set is empty and when it is unbounded above; the definition assumes nothing about m, p, o, or boundedness, while parts 3 and 4 of uniform_last_horizon prove BddAbove (horizons p o) under 3 ≤ m, positivity and unit sum of p, and positivity of o."
+    },
+    {
+      "decl": "HorizonLawUndefeatedHorseRaceBets.orbitClosure",
+      "discipline": "econ-finance",
+      "canonical_reference": "Hardy and Wright, An Introduction to the Theory of Numbers, 6th ed., Oxford University Press, 2008, Chapter XXIII, Section 23.1 (Kronecker's Theorem); stated in the Setting and definitions section of the paper.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "For any q : ℝ, orbitClosure q is the topological closure in UnitAddCircle (ℝ / ℤ) of Set.range (fun n : ℕ => ((((n : ℝ) + 1) * q : ℝ) : UnitAddCircle)), capturing the multiples (n + 1) * q for n : ℕ modulo 1. The definition imposes no range hypothesis on q; 0 < q and q < 1 are assumed in parts 2 and 4 of uniform_last_horizon."
+    },
+    {
+      "decl": "HorizonLawUndefeatedHorseRaceBets.edgeDepth",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work; stated in the Setting and definitions section of the paper.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "For any q : ℝ, edgeDepth q is 1 / 2 - ⨅ t : orbitClosure q, ‖(t : UnitAddCircle) - (((1 - 2 * q) / 6 : ℝ) : UnitAddCircle)‖, using real divisions by 2 and 6 and the quotient norm on UnitAddCircle (distance to the nearest integer). The definition imposes no range hypothesis on q and uses Lean's real iInf (which defaults to 0 on empty or unbounded-below families, though norms are nonnegative and ((((0 : ℕ) : ℝ) + 1) * q : UnitAddCircle) ∈ orbitClosure q); part 2 of uniform_last_horizon assumes 0 < q < 1 and proves that the infimum is attained on orbitClosure q."
+    },
+    {
+      "decl": "HorizonLawUndefeatedHorseRaceBets.horizonScale",
+      "discipline": "econ-finance",
+      "canonical_reference": "Defined by this work; stated in the Setting and definitions section of the paper.",
+      "restrictions": [],
+      "stated_in": [],
+      "fidelity": "exact",
+      "notes": "For any m : ℕ with hm : 3 ≤ m and any p : Fin m → ℝ, horizonScale hm p is ((1 - p ⟨0, ...⟩) * (1 - p ⟨0, ...⟩ - p ⟨1, ...⟩) ^ 2) ^ (-(1 / 3) : ℝ), using 0-based indexing into Fin m, real division by 3, and Real.rpow. The definition assumes nothing about the ordering, signs, or sum of p, so for arbitrary p the entries at 0 and 1 need not be the largest and the base could be nonpositive (where Real.rpow uses its total-function fallback, including 0 ^ (-(1 / 3)) = 0); part 3 of uniform_last_horizon assumes ∀ i, 0 < p i, ∑ i, p i = 1, and Antitone p."
+    }
+  ]
 }

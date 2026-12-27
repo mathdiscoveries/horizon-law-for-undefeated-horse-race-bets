@@ -20,18 +20,18 @@
     },
     {
       "path": "HorizonLawUndefeatedHorseRaceBets/fidelity.json",
-      "source_sha256": "e31db1c861eaadaf44e30a96ab199d11f7a9f2da11f536e5b38d167f5516a55b",
-      "source_lines": 276,
-      "reader_sha256": "0ede72698873fef1647b90b896c6e8f4df6c2e1fd7fbf0ccd7a894987b3457bc",
-      "reader_lines": 248,
+      "source_sha256": "ff3b912c30841df82c5420d658d272a3358cd7ec272e4cbecdf7fa9fc8556381",
+      "source_lines": 244,
+      "reader_sha256": "c587b1decf8907cf0c793d4b01a787a2f818f2a1b86439bd5720589c1d0f7f1c",
+      "reader_lines": 226,
       "summary": "standalone reader metadata export; reader prose normalized"
     },
     {
       "path": "HorizonLawUndefeatedHorseRaceBets/receipt.json",
-      "source_sha256": "8553d6ec5e8a993ce1a03a18b1cb050934a3ffaf00bd8a0ea0fe99cf2cd8434c",
-      "source_lines": 2944,
-      "reader_sha256": "70178a47c0f9d3b92522019b5cc59f23f9b1afc3fc671d154520493f18d505cf",
-      "reader_lines": 2736,
+      "source_sha256": "62bf8bb670f9377ae41bbb4bf3ab9ea9fc8c6f7a980ab2e346aec6d76d676d8e",
+      "source_lines": 2947,
+      "reader_sha256": "60c80361133f33067a50a8a813d87c7ae051711eecbaf0739ac11e4278f72c6e",
+      "reader_lines": 2737,
       "summary": "standalone reader metadata export"
     },
     {
