@@ -33,7 +33,7 @@ sources:
     location: "Theorem 1 and Corollary 2, p. 164; Mathematics of Operations Research 5(2), 1980, Zbl 0442.90120"
     relationship: background
     author_endorsement: n/a
-    note: "The bettor who maximizes expected log wealth, with capital multiplied by an independent uniform variable on [0,2], is not beaten with probability above 1/2. For the bet without this randomization the bound is 1/c for the probability that a rival reaches c times its wealth, and at c = 1 it says nothing about a majority."
+    note: "Suppose that the largest expected log wealth is finite. The bettor who attains it, with capital multiplied by an independent uniform variable on [0,2], is not beaten with probability above 1/2. For this bet without the randomization the bound is 1/c for the probability that a rival reaches c times its wealth, and at c = 1 it says nothing about a majority."
   - title: "Game-theoretic optimal portfolios"
     authors:
       - "Robert M. Bell"
@@ -50,10 +50,10 @@ sources:
       - "Tat Dat Tran"
     id: "https://arxiv.org/abs/2003.06793"
     type: paper
-    location: "Appendix G and Proposition 3"
+    location: "Section 2.2, Appendix G and Proposition 3"
     relationship: background
     author_endorsement: n/a
-    note: "A finite game with two environments and randomized starting sizes. It says nothing for three or more horses without randomization."
+    note: "A finite game with two environments and randomized starting sizes. Section 2.2 also compares two fixed strategies without a random factor, by which of them is more likely to end ahead. It states no last horizon."
   - title: "Exact Finite-Horizon Quantile Kelly for Repeated Multi-Outcome Events"
     authors:
       - "Christopher D. Long"
@@ -89,7 +89,7 @@ sources:
     location: "Abstract; Games 10(1), 2019"
     relationship: background
     author_endorsement: n/a
-    note: "A game between two investors in continuous time, with randomized starting wealth. It has no last horizon for bets without randomization. Only the abstract was read."
+    note: "A game between two investors in continuous time, with randomized starting wealth. The abstract mentions no last horizon for bets without randomization. Only the abstract was read."
   - title: "General notions of statistical depth function"
     authors:
       - "Yijun Zuo"
