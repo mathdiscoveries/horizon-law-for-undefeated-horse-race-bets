@@ -1,0 +1,46 @@
+{
+  "checks": [
+    {
+      "detail": "",
+      "name": "races of the table: every win count has one median only, at each n up to 60 Q(p)",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "races of the table: of the 987 later horizons 479 have medians with another sum, and 508 a half-plane confirmed with integers",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "equal horses: ratio above 33",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "equal horses, n = 3: largest mass 11/27",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "equal horses: the rival with less on the first horse and equal stakes on the others wins with 48/81 at n = 4 and 112/243 at n = 5",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "least d(q) is 2/5, at 1/5 and 4/5 only",
+      "ok": true
+    },
+    {
+      "detail": "",
+      "name": "ratio at the edge q = 1/5 is below 0.51",
+      "ok": true
+    }
+  ],
+  "input_params": [],
+  "schema": "paper-numbers-v1",
+  "tables": {
+    "edges": "$1/2$&$1/2$&$0.742$&$0.820$&$0.844$&$0.860$\\\\\n$1/3$&$4/9$&$0.696$&$0.780$&$0.814$&$0.827$\\\\\n$1/5$&$2/5$&$0.742$&$0.810$&$0.842$&$0.860$\\\\\n$1/10$&$7/15$&$0.974$&$1.110$&$1.122$&$1.155$\\\\",
+    "races": "$(1,1,1)/3$&$78$&$(26,26,26)/78$&$2.38$&$33.2$\\\\\n$(3,2,2)/7$&$35$&$(15,10,10)/35$&$2.78$&$13.0$\\\\\n$(3,3,2)/8$&$24$&$(9,9,6)/24$&$2.95$&$8.5$\\\\\n$(3,3,1)/7$&$14$&$(6,6,2)/14$&$4.41$&$3.4$\\\\\n$(9,1,1)/11$&$133$&$(109,12,12)/133$&$8.73$&$15.3$\\\\"
+  },
+  "values": {}
+}
