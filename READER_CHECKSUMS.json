@@ -28,7 +28,7 @@
     },
     {
       "path": "HorizonLawUndefeatedHorseRaceBets/receipt.json",
-      "source_sha256": "62bf8bb670f9377ae41bbb4bf3ab9ea9fc8c6f7a980ab2e346aec6d76d676d8e",
+      "source_sha256": "ac90fd102abc90be46c67db26c1d348b4523dc6bad8c45f4f117f60d08e4fabc",
       "source_lines": 2947,
       "reader_sha256": "60c80361133f33067a50a8a813d87c7ae051711eecbaf0739ac11e4278f72c6e",
       "reader_lines": 2737,
@@ -36,18 +36,18 @@
     },
     {
       "path": "README.md",
-      "source_sha256": "dab72e7f753b41dbd94c613e9ddb0a7077db748f17670bce1752250a0e225cb7",
-      "source_lines": 147,
-      "reader_sha256": "692e90049e3aa67166df491f5241fb636dd143a4d9f1f181c753cf225f62a815",
-      "reader_lines": 149,
+      "source_sha256": "c4be7206fe78b095eb737e5100a2f1c06913fce812d3d584e70dd57c66845071",
+      "source_lines": 157,
+      "reader_sha256": "ad045973fb8bfc7bab5f5da55447f9b056930836cebae6a794c94bd84e69c688",
+      "reader_lines": 159,
       "summary": "reader checksum note added"
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "f6c5fe624c25984866b2f2c2c501fa4823d2198ea39fd8f4df48a06dc7da7f36",
-      "source_lines": 245,
-      "reader_sha256": "ce28cee3200be0a550d1bd924d2ac54154f01c5711ed75b8bd6c384ebc7596f0",
-      "reader_lines": 246,
+      "source_sha256": "bede260ccc2394dadbb477372b7750dc4137bcdb20761a2588d048e1160a3d5a",
+      "source_lines": 264,
+      "reader_sha256": "867494888472ea1422abeb5e62dd2b72095f808f78fd7691e56650cd1ae0b6cd",
+      "reader_lines": 265,
       "summary": "standalone reader metadata export; claim counts taken from the audit receipt"
     },
     {

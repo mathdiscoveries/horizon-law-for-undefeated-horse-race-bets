@@ -3,7 +3,7 @@ version: "v0.4"
 
 project:
   name: "How long can an undefeated bettor exist in a horse race? A uniform horizon law with an explicit edge constant"
-  description: "A race has m ≥ 3 horses with positive win probabilities that add up to 1. A bettor stakes fixed fractions of current wealth in n independent races, at fixed positive odds. The bet is undefeated if no other fixed bet ends with strictly more wealth with probability above 1/2, on the same results. N(p) is the last horizon n ≥ 1 with an undefeated bet, or 0 if there is none. Lean proves that c Q ≤ 1 + N(p) ≤ C Q for p in decreasing order, with Q = ((1 - p_1)(1 - p_1 - p_2)²)^(-1/3) and constants 0 < c ≤ C that do not depend on m or p. It also proves the limit of r^(2/3) N(p) when two horses have the probabilities (1 - r) q and (1 - r)(1 - q), with m and q in (0,1) fixed and r → 0. No cited theorem is a hypothesis. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/horizon-law-for-undefeated-horse-race-bets"
+  description: "A race has m ≥ 3 horses with positive win probabilities that add up to 1. From one unit, every bet stakes fixed nonnegative fractions of current wealth, totalling 1, in n independent races at common fixed positive odds. The bet is undefeated if no other fixed bet ends with strictly more wealth with probability above 1/2, on the same results. N(p) is the last horizon n ≥ 1 with an undefeated bet, or 0 if there is none. Lean proves that c Q ≤ 1 + N(p) ≤ C Q for p in decreasing order, with Q = ((1 - p_1)(1 - p_1 - p_2)²)^(-1/3) and constants 0 < c ≤ C that do not depend on m or p. It also proves the limit of r^(2/3) N(p) when two horses have the probabilities (1 - r) q and (1 - r)(1 - q), with fixed m ≥ 3 and fixed q in (0,1), as r → 0. No cited theorem is a hypothesis. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/horizon-law-for-undefeated-horse-race-bets"
   authors:
     - "Tyler B. Hughes"
   license: "Apache-2.0"
@@ -15,7 +15,7 @@ classification:
   msc2020: ["60C05", "91A60", "60F05"]
 
 sources:
-  - title: "The last horizon with an undefeated bet in a horse race"
+  - title: "Undefeated bets in independent races of three or more horses"
     authors:
       - "Tyler B. Hughes"
     id: "https://mathdiscoveries.org/results/horizon-law-for-undefeated-horse-race-bets"
@@ -72,6 +72,25 @@ sources:
     relationship: background
     author_endorsement: n/a
     note: "Maximizing the median fortune, which does not compare two fortunes on the same outcomes. Only the abstract was read."
+  - title: "On the extensive number of plays to achieve superior performance with the geometric mean strategy"
+    authors:
+      - "Donald C. Aucamp"
+    id: "https://doi.org/10.1287/mnsc.39.9.1163"
+    type: paper
+    location: "Abstract; Management Science 39(9), 1993"
+    relationship: background
+    author_endorsement: n/a
+    note: "How many plays the log strategy may need to outperform a significantly different one. The abstract mentions no last horizon with an undefeated bet. Only the abstract was read."
+  - title: "Competitive advantage of Huffman and Shannon-Fano codes"
+    authors:
+      - "Spencer Congero"
+      - "Kenneth Zeger"
+    id: "https://doi.org/10.1109/TIT.2024.3417010"
+    type: paper
+    location: "Corollary 2.6; IEEE Transactions on Information Theory 70(11), 2024"
+    relationship: background
+    author_endorsement: n/a
+    note: "Prefix codes compared without a random factor, by the probability of a shorter minus that of a longer codeword. For a source drawn uniformly from the simplex, a Huffman code is optimal in this sense with a probability that tends to zero as the source grows. The introduction and the section with this corollary were read. They have no repeated bets and no last horizon."
   - title: "Competitive optimality in testing by betting via Bell-Cover randomization"
     authors:
       - "Aaditya Ramdas"

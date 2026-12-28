@@ -13,7 +13,7 @@ undefeated, and `N(p) = 0` if there is none. This package proves how large `N(p)
 
 - **For every race.** Let `p` be in decreasing order and `Q(p) = ((1 - p_1)(1 - p_1 - p_2)^2)^(-1/3)`.
   Then `c Q(p) ≤ 1 + N(p) ≤ C Q(p)`, with constants `0 < c ≤ C` that depend on neither `m` nor `p`.
-- **When all but two horses are rare.** Fix `m` and `0 < q < 1`. Give two horses the probabilities
+- **When all but two horses are rare.** Fix `m ≥ 3` and `0 < q < 1`. Give two horses the probabilities
   `(1 - r) q` and `(1 - r)(1 - q)`, and let the others share `r` in any way. As `r → 0`,
   `r^(2/3) N(p) → (2 d(q))^(2/3) (2 π q (1 - q))^(-1/3)`.
 
@@ -113,6 +113,8 @@ The constants `c` and `C` are not given as numbers. No rate of convergence is pr
 - **Omri Tal and Tat Dat Tran** (2020), *"Adaptive Bet-Hedging Revisited: Considerations of Risk and Time Horizon"* (`https://arxiv.org/abs/2003.06793`) — Section 2.2, Appendix G and Proposition 3. A finite game with two environments and randomized starting sizes. Section 2.2 also compares two fixed strategies without a random factor, by which of them is more likely to end ahead. It states no last horizon.
 - **Christopher D. Long** (2026), *"Exact Finite-Horizon Quantile Kelly for Repeated Multi-Outcome Events"* (`https://arxiv.org/abs/2604.17577`) — Corollary 3.5, Theorem 7.9 and Example 7.12. The same multinomial outcomes, but one bettor maximizes a quantile of the final wealth. No comparison with every rival on the same outcomes.
 - **Stewart N. Ethier** (2004), *"The Kelly system maximizes median fortune"* (`https://doi.org/10.1239/jap/1101840570`) — Abstract; Journal of Applied Probability 41(4), 2004, Zbl 1062.60045. Maximizing the median fortune, which does not compare two fortunes on the same outcomes. Only the abstract was read.
+- **Donald C. Aucamp** (1993), *"On the extensive number of plays to achieve superior performance with the geometric mean strategy"* (`https://doi.org/10.1287/mnsc.39.9.1163`) — Abstract; Management Science 39(9), 1993. How many plays the log strategy may need to outperform a significantly different one. The abstract mentions no last horizon with an undefeated bet. Only the abstract was read.
+- **Spencer Congero and Kenneth Zeger** (2024), *"Competitive advantage of Huffman and Shannon-Fano codes"* (`https://doi.org/10.1109/TIT.2024.3417010`) — Corollary 2.6; IEEE Transactions on Information Theory 70(11), 2024. Prefix codes compared without a random factor, by the probability of a shorter minus that of a longer codeword. For a source drawn uniformly from the simplex, a Huffman code is optimal in this sense with a probability that tends to zero as the source grows. The introduction and the section with this corollary were read. They have no repeated bets and no last horizon.
 - **Aaditya Ramdas** (2026), *"Competitive optimality in testing by betting via Bell-Cover randomization"* (`https://arxiv.org/abs/2609.35714`) — Theorem 3.5. A guarantee with probability one half for a bet multiplied by an independent uniform variable on (0,2). It gives no such conclusion with the multiplier fixed at 1.
 - **Alex Garivaltis** (2019), *"Game-Theoretic Optimal Portfolios for Jump Diffusions"* (`https://doi.org/10.3390/g10010008`) — Abstract; Games 10(1), 2019. A game between two investors in continuous time, with randomized starting wealth. The abstract mentions no last horizon for bets without randomization. Only the abstract was read.
 - **Yijun Zuo and Robert Serfling** (2000), *"General notions of statistical depth function"* (`https://doi.org/10.1214/aos/1016218226`) — Abstract. General properties of depth functions, which include half-space depth. The abstract has no criterion for depth one half in a multinomial law. Only the abstract was read.
@@ -131,10 +133,18 @@ found in a search made in December 2026, which did not cover unindexed notes or 
 print. The entries say where only the abstract was read and where the text was not opened.
 
 **Remark on the search log.** `sources/litsearch.md` is kept as it was written. Its comparison C3 says that
-Proposition 1 of Tal and Tran assumes complementary win probabilities. In fact their Proposition 1(i), in
-Appendix H, states for the case without extinction that the two win probabilities add up to 1. The proof adds
-two strict inequalities and leaves out ties. For two fixed bets without a random factor ties can occur, and
-then the sum is below 1.
+Proposition 1 of Tal and Tran assumes complementary win probabilities. This is a conclusion there and not an
+assumption. Their Proposition 1(i), in Appendix H, is about the game with random starting sizes. It states for
+the case without extinction that the two win probabilities add up to 1. The proof adds two strict
+inequalities, so it needs that ties have probability zero. This holds, for example, if all returns are
+positive and the starting sizes are independent and uniform. If both products of returns can be zero, a tie is
+possible with random starting sizes too. In Section 2.2 they compare two strategies without random starting
+sizes. For two fixed bets compared in this way ties can occur, and then the sum is below 1.
+
+**Remark on the computations.** Section 9 of `sources/proof.md` reports finite computations with a program
+that is not part of the Lean package. The program that makes the tables of the paper finds the same two
+horizons, 78 for three equal horses and 133 for `p = (9,1,1)/11`. It does not repeat the comparison of one
+bet with 60 random rivals. That comparison is only a sample, and no proof uses it.
 
 ## Verification
 

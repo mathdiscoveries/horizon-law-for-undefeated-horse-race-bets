@@ -6,7 +6,7 @@
     }
   ],
   "title": "How long can an undefeated bettor exist in a horse race? A uniform horizon law with an explicit edge constant",
-  "description": "<p>A race has m ≥ 3 horses. Horse i wins with probability p_i > 0, and these probabilities add up to 1. In n independent races a bettor stakes fixed fractions of current wealth on the horses, at fixed positive odds. The bet is undefeated at horizon n if no other fixed bet ends with strictly more wealth with probability above 1/2, on the same race results. N(p) is the last horizon n ≥ 1 at which an undefeated bet exists, and it is 0 if there is none.</p><p>This Lean 4 package proves two statements. (1) The numbers of wins are multinomial. (2) The horizon law. N(p) depends neither on the odds nor on the order of the horses. There are constants 0 &lt; c ≤ C, independent of m and p, such that c Q ≤ 1 + N(p) ≤ C Q for all p in decreasing order, where Q = ((1 - p_1)(1 - p_1 - p_2)²)^(-1/3). If two designated horses have the probabilities (1 - r)q and (1 - r)(1 - q) with q in (0,1) fixed, m is fixed and r tends to 0, then r^(2/3) N(p) tends to (2d(q))^(2/3) (2πq(1 - q))^(-1/3). Here d(q) is a number between 1/3 and 1/2 that is defined by the multiples of q modulo 1. It equals 1/2 if q is irrational or q = 1/2.</p><p>The proofs use no cited theorem as a hypothesis and only the axioms propext, Classical.choice and Quot.sound. The constants c and C are not given as numbers.</p><p>Generated and checked by AI systems. No human mathematician has yet refereed the proof.</p>",
+  "description": "<p>A race has m ≥ 3 horses. Horse i wins with probability p_i > 0, and these probabilities add up to 1. Every bettor starts with one unit. A bet consists of fixed nonnegative fractions that sum to 1, one for each horse, and in each of n independent races the bettor stakes all current wealth on the horses in these fractions. The same fixed positive odds apply to all bettors. The bet is undefeated at horizon n if no other fixed bet ends with strictly more wealth with probability above 1/2, on the same race results. N(p) is the last horizon n ≥ 1 at which an undefeated bet exists, and it is 0 if there is none.</p><p>This Lean 4 package proves two statements. (1) The numbers of wins are multinomial. (2) The horizon law. N(p) depends neither on the odds nor on the order of the horses. There are constants 0 &lt; c ≤ C, independent of m and p, such that c Q ≤ 1 + N(p) ≤ C Q for all p in decreasing order, where Q = ((1 - p_1)(1 - p_1 - p_2)²)^(-1/3). If two designated horses have the probabilities (1 - r)q and (1 - r)(1 - q) with q in (0,1) fixed, m is fixed and r tends to 0, then r^(2/3) N(p) tends to (2d(q))^(2/3) (2πq(1 - q))^(-1/3). Here d(q) is a number between 1/3 and 1/2 that is defined by the multiples of q modulo 1. It equals 1/2 if q is irrational or q = 1/2.</p><p>The proofs use no cited theorem as a hypothesis and only the axioms propext, Classical.choice and Quot.sound. The constants c and C are not given as numbers.</p><p>Generated and checked by AI systems. No human mathematician has yet refereed the proof.</p>",
   "upload_type": "software",
   "access_right": "open",
   "license": "apache-2.0",
@@ -49,6 +49,16 @@
     },
     {
       "identifier": "10.1239/jap/1101840570",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1287/mnsc.39.9.1163",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1109/TIT.2024.3417010",
       "relation": "references",
       "scheme": "doi"
     },

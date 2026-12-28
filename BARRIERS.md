@@ -18,6 +18,12 @@ The written proof cites the central limit theorem, Poisson convergence, the Berr
 density of the orbit of an irrational rotation. The Lean proof does not need the first three, and it proves
 the fourth.
 
+The closest earlier results are background. Robert M. Bell and Thomas M. Cover treat bettors who may randomize
+their starting capital: *Competitive optimality of logarithmic investment* (1980,
+https://doi.org/10.1287/moor.5.2.161), Theorem 1 and Corollary 2, and *Game-theoretic optimal portfolios* (1988,
+https://doi.org/10.1287/mnsc.34.6.724), Theorems 1 and 4. Neither is a hypothesis of a compared theorem, and the
+Lean proof uses neither.
+
 ## Outside the compared statements
 
 - The constants `c` and `C` of part 3 are not given as numbers, so the theorem does not determine `N(p)` for a
