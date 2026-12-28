@@ -18,12 +18,12 @@ sources:
   - title: "Undefeated bets in independent races of three or more horses"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/horizon-law-for-undefeated-horse-race-bets"
+    id: "https://doi.org/10.5281/zenodo.25716002"
     type: paper
-    location: "https://mathdiscoveries.org/results/horizon-law-for-undefeated-horse-race-bets"
+    location: "https://doi.org/10.5281/zenodo.25716002"
     relationship: formalizes
     author_endorsement: participated
-    note: "Paper and companion page for the uniform horizon law and the edge limit proved here. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "Paper and companion page for the uniform horizon law and the edge limit proved here. Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/horizon-law-for-undefeated-horse-race-bets."
   - title: "Competitive optimality of logarithmic investment"
     authors:
       - "Robert M. Bell"
