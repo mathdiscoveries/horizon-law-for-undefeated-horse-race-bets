@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "How long can an undefeated bettor exist in a horse race? A uniform horizon law with an explicit edge constant"
+  name: "Horizon law for undefeated horse-race bets"
   description: "A race has m ≥ 3 horses with positive win probabilities that add up to 1. From one unit, every bet stakes fixed nonnegative fractions of current wealth, totalling 1, in n independent races at common fixed positive odds. The bet is undefeated if no other fixed bet ends with strictly more wealth with probability above 1/2, on the same results. N(p) is the last horizon n ≥ 1 with an undefeated bet, or 0 if there is none. Lean proves that c Q ≤ 1 + N(p) ≤ C Q for p in decreasing order, with Q = ((1 - p_1)(1 - p_1 - p_2)²)^(-1/3) and constants 0 < c ≤ C that do not depend on m or p. It also proves the limit of r^(2/3) N(p) when two horses have the probabilities (1 - r) q and (1 - r)(1 - q), with fixed m ≥ 3 and fixed q in (0,1), as r → 0. No cited theorem is a hypothesis. Generated and checked by AI systems. No human mathematician has yet refereed the proof. https://mathdiscoveries.org/results/horizon-law-for-undefeated-horse-race-bets"
   authors:
     - "Tyler B. Hughes"
@@ -15,7 +15,7 @@ classification:
   msc2020: ["60C05", "91A60", "60F05"]
 
 sources:
-  - title: "Undefeated bets in independent races of three or more horses"
+  - title: "Horizon law for undefeated horse-race bets"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.25716002"
